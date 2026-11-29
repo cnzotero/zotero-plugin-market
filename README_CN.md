@@ -28,10 +28,12 @@
 - **一视同仁零推广位**：所有插件按统一公开规则排序筛选，无付费置顶、无推荐位。
 - **零隐私采集**：不收集用户信息、不上传任何使用记录、不读取个人文献库。
 
-## 相关页面
+## 相关页面与讨论区
 
+- 社区讨论与插件推荐反馈：[GitHub Discussions](https://github.com/cnzotero/zotero-plugin-market/discussions)
 - 插件市场官方说明与图文教程：[zoterocn.org/plugin](https://zoterocn.org/plugin)
 - 在线插件下载广场：[zoterocn.org/plugins](https://zoterocn.org/plugins)
+- 插件排行榜（Awesome Zotero Plugins）：[zoterocn.org/plugins/charts](https://zoterocn.org/plugins/charts)
 - Zotero 10 兼容插件清单：[zoterocn.org/compat/zotero-10](https://zoterocn.org/compat/zotero-10)
 - 按本科 / 硕士 / 博士配插件：[zoterocn.org/packs](https://zoterocn.org/packs)
 - 社区主仓库与文档：[cnzotero/zotero-community](https://github.com/cnzotero/zotero-community)

@@ -28,8 +28,9 @@ After installation, click the **Plugin Market (插件市场)** button next to th
 - **Strict Security & Zero Telemetry**: Only installs `.xpi` packages directly from each author's own GitHub repository, verifies the add-on ID before installing, and never reads your library or collects personal data.
 - **Fair Directory**: Zero paid placements, zero sponsored pins—every plugin uses the same filtering and sorting rules.
 
-## Related Pages
+## Related Pages & Discussions
 
+- Community Discussions & Q&A: [GitHub Discussions](https://github.com/cnzotero/zotero-plugin-market/discussions)
 - Plugin Market Landing Page: [zoterocn.org/plugin](https://zoterocn.org/plugin)
 - Online Plugin Directory: [zoterocn.org/plugins](https://zoterocn.org/plugins)
 - Zotero 10 Compatibility List: [zoterocn.org/compat/zotero-10](https://zoterocn.org/compat/zotero-10)
