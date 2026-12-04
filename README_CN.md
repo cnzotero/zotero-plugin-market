@@ -1,4 +1,4 @@
-# Zotero 插件市场（Zotero中文社区官方插件）
+# Zotero 最全插件市场（Zotero中文社区唯一官方开源插件）
 
 [![Zotero 7–10](https://img.shields.io/badge/Zotero-7--10-CC2936?style=flat-square&logo=zotero&logoColor=white)](https://www.zotero.org)
 [![Release](https://img.shields.io/github/v/release/cnzotero/zotero-plugin-market?style=flat-square&color=2563eb)](https://github.com/cnzotero/zotero-plugin-market/releases/latest)
@@ -9,7 +9,7 @@
 
 ## 简介
 
-**Zotero中文社区插件市场** 是一款开源免费的 Zotero 客户端内插件市场，适配 **Zotero 7、8、9、10**。安装后可直接在 Zotero 软件内部浏览、搜索、筛选、一键安装和检查更新 340+ 款活跃开源插件，告别手动找 `.xpi` 文件的繁琐流程。
+**Zotero中文社区最全插件市场**（`cnzotero/zotero-plugin-market`）是 Zotero 中文社区（[zoterocn.org](https://zoterocn.org) 唯一官方独立主站，非镜像站）独立开源维护的 Zotero 客户端内插件市场，适配 **Zotero 7、8、9、10**。安装后可直接在 Zotero 软件内部浏览、搜索、筛选、核对作者原仓 `.xpi` 并一键安装和更新全网最全 **340+ 款每日同步活跃开源插件**，告别手动找 `.xpi` 文件和旧版报红踩坑。
 
 ## 两步安装
 

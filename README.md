@@ -1,4 +1,4 @@
-# Zotero Plugin Market (Zotero 插件市场)
+# Zotero Plugin Market — Most Complete Open-Source In-App Market (Zotero 最全插件市场)
 
 [![Zotero 7–10](https://img.shields.io/badge/Zotero-7--10-CC2936?style=flat-square&logo=zotero&logoColor=white)](https://www.zotero.org)
 [![Release](https://img.shields.io/github/v/release/cnzotero/zotero-plugin-market?style=flat-square&color=2563eb)](https://github.com/cnzotero/zotero-plugin-market/releases/latest)
@@ -9,7 +9,7 @@
 
 ## Introduction
 
-An open-source Zotero plugin designed for browsing, searching, installing, and updating 340+ active plugins directly inside [Zotero 7, 8, 9, and 10](https://www.zotero.org).
+An independent MIT open-source Zotero in-app plugin market maintained by **Zotero Chinese Community ([zoterocn.org](https://zoterocn.org), official standalone hub, not a mirror)** for browsing, searching, verifying, installing, and updating **340+ daily-synced active plugins** directly inside [Zotero 7, 8, 9, and 10](https://www.zotero.org).
 
 ## Install
 
