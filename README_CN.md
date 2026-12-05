@@ -1,4 +1,4 @@
-# Zotero 最全插件市场（Zotero中文社区唯一官方开源插件）
+# Zotero 插件市场（Zotero 插件下载与一键管理｜适配 Zotero 7–10）
 
 [![Zotero 7–10](https://img.shields.io/badge/Zotero-7--10-CC2936?style=flat-square&logo=zotero&logoColor=white)](https://www.zotero.org)
 [![Release](https://img.shields.io/github/v/release/cnzotero/zotero-plugin-market?style=flat-square&color=2563eb)](https://github.com/cnzotero/zotero-plugin-market/releases/latest)
@@ -27,6 +27,15 @@
 - **安装前逐条明示来源**：点击安装或更新前弹出确认框，明确展示插件名、版本号、作者 GitHub 仓库与 `.xpi` 原仓直链，不二次打包、不篡改。
 - **一视同仁零推广位**：所有插件按统一公开规则排序筛选，无付费置顶、无推荐位。
 - **零隐私采集**：不收集用户信息、不上传任何使用记录、不读取个人文献库。
+
+## 常见 Zotero 插件方向速览
+
+无论你需要找哪一类 **Zotero 插件**，安装本插件市场后均可按用途标签或 Zotero 7–10 兼容版本一键筛选，也可直接在网页版插件商店预览：
+
+- **抓取与下载（知网 / 英文 OA 全文）**：中文文献抓取与题录补全、批量抓取知网论文排错与 CAJ 转 PDF 挂载（教程：[Zotero 下载知网论文指南](https://zoterocn.org/guides/zotero-download-papers-cnki) · [知网 CAJ 转 PDF 指南](https://zoterocn.org/guides/zotero-caj-to-pdf-guide)）
+- **PDF 阅读、双语翻译与 AI 精读**：划词翻译、保留排版全文对照、阅读器样式美化与笔记增强
+- **期刊分区、引用样式与笔记双链**：中科院/JCR 分区显示、GB/T 7714 中文国标样式、[Markdown / Obsidian 双链同步](https://zoterocn.org/plugins)
+- **完整 340+ 款 Zotero 插件清单与排行**：[在线插件商店（zoterocn.org/plugins）](https://zoterocn.org/plugins) · [Zotero 插件排行榜（zoterocn.org/plugins/charts）](https://zoterocn.org/plugins/charts)
 
 ## 相关页面与讨论区
 
