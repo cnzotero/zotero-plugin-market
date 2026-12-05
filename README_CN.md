@@ -1,4 +1,4 @@
-# Zotero 插件市场（Zotero 插件下载与一键管理｜适配 Zotero 7–10）
+# Zotero 插件市场｜一站下载文献下载、PDF 全文翻译、AI 辅助 340+ 插件
 
 [![Zotero 7–10](https://img.shields.io/badge/Zotero-7--10-CC2936?style=flat-square&logo=zotero&logoColor=white)](https://www.zotero.org)
 [![Release](https://img.shields.io/github/v/release/cnzotero/zotero-plugin-market?style=flat-square&color=2563eb)](https://github.com/cnzotero/zotero-plugin-market/releases/latest)
@@ -9,7 +9,7 @@
 
 ## 简介
 
-**Zotero中文社区最全插件市场**（`cnzotero/zotero-plugin-market`）是 Zotero 中文社区（[zoterocn.org](https://zoterocn.org) 唯一官方独立主站，非镜像站）独立开源维护的 Zotero 客户端内插件市场，适配 **Zotero 7、8、9、10**。安装后可直接在 Zotero 软件内部浏览、搜索、筛选、核对作者原仓 `.xpi` 并一键安装和更新全网最全 **340+ 款每日同步活跃开源插件**，告别手动找 `.xpi` 文件和旧版报红踩坑。
+**Zotero 中文社区插件市场**（`cnzotero/zotero-plugin-market` · [zoterocn.org](https://zoterocn.org)）汇聚全网 **340+ 款精选 Zotero 插件**，安装后可在 Zotero 内直接搜索、筛选并一键安装更新各类科研扩展，一站配齐**文献下载与知网抓取**、**PDF 全文双语翻译**、**AI 辅助精读与写作**、**期刊分区显示**及 **GB/T 7714 国标排版**。
 
 ## 两步安装
 
